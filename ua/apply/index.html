@@ -296,7 +296,41 @@ body{background-color:#ffffff;color:var(--contrast);}a{color:var(--accent);}a{te
 		</div>
 					</div>
 		</section>
-				<div class="elementor-element elementor-element-b686a79 exad-sticky-section-no exad-glass-effect-no elementor-widget elementor-widget-spacer" data-id="b686a79" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-element elementor-element-ulta-apply-cta exad-sticky-section-no exad-glass-effect-no elementor-widget elementor-widget-button" data-id="ulta-apply-cta" data-element_type="widget" data-e-type="widget" data-widget_type="button.default" style="text-align:center; margin: 30px 0 0;">
+				<style>#ulta-apply-cta-btn:hover{background-color:#0066cc !important;}</style>
+				<div class="elementor-widget-container">
+					<div class="elementor-button-wrapper">
+						<a id="ulta-apply-cta-btn" class="elementor-button elementor-button-link elementor-size-md" href="#application-form-tab" role="button" style="background-color:#0079ff; color:#ffffff; font-family:'Inter',sans-serif; font-size:16px; font-weight:400; line-height:1; padding:12px 40px; border-radius:6px; display:inline-flex; align-items:center; justify-content:center; text-decoration:none; transition:background-color .2s ease;">
+							<span class="elementor-button-content-wrapper">
+								<span class="elementor-button-text">Форма заявки</span>
+							</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<script>
+				(function () {
+					var btn = document.getElementById('ulta-apply-cta-btn');
+					if (!btn) return;
+					btn.addEventListener('click', function (e) {
+						e.preventDefault();
+						var tab = document.getElementById('application-form');
+						if (tab) { tab.click(); }
+						var target = document.getElementById('application-form-tab') || document.getElementById('eael-advance-tabs-b6235ba');
+						if (target) {
+							window.setTimeout(function () {
+								target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+							}, 60);
+						}
+						window.setTimeout(function () {
+							if (window.Cognito && typeof window.Cognito.resize === 'function') {
+								window.Cognito.resize();
+							}
+						}, 150);
+					});
+				})();
+			</script>
+			<div class="elementor-element elementor-element-b686a79 exad-sticky-section-no exad-glass-effect-no elementor-widget elementor-widget-spacer" data-id="b686a79" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
 				<div class="elementor-widget-container">
 							<div class="elementor-spacer">
 			<div class="elementor-spacer-inner"></div>
