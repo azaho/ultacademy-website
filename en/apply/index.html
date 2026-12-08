@@ -300,7 +300,41 @@ body{background-color:#ffffff;color:var(--contrast);}a{color:var(--accent);}a{te
 		</div>
 					</div>
 		</section>
-				<div class="elementor-element elementor-element-b686a79 exad-sticky-section-no exad-glass-effect-no elementor-widget elementor-widget-spacer" data-id="b686a79" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-element elementor-element-ulta-apply-cta exad-sticky-section-no exad-glass-effect-no elementor-widget elementor-widget-button" data-id="ulta-apply-cta" data-element_type="widget" data-e-type="widget" data-widget_type="button.default" style="text-align:center; margin: 30px 0 0;">
+				<style>#ulta-apply-cta-btn:hover{background-color:#0066cc !important;}</style>
+				<div class="elementor-widget-container">
+					<div class="elementor-button-wrapper">
+						<a id="ulta-apply-cta-btn" class="elementor-button elementor-button-link elementor-size-md" href="#application-form-tab" role="button" style="background-color:#0079ff; color:#ffffff; font-family:'Inter',sans-serif; font-size:16px; font-weight:400; line-height:1; padding:12px 40px; border-radius:6px; display:inline-flex; align-items:center; justify-content:center; text-decoration:none; transition:background-color .2s ease;">
+							<span class="elementor-button-content-wrapper">
+								<span class="elementor-button-text">Application Form</span>
+							</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<script>
+				(function () {
+					var btn = document.getElementById('ulta-apply-cta-btn');
+					if (!btn) return;
+					btn.addEventListener('click', function (e) {
+						e.preventDefault();
+						var tab = document.getElementById('application-form');
+						if (tab) { tab.click(); }
+						var target = document.getElementById('application-form-tab') || document.getElementById('eael-advance-tabs-b6235ba');
+						if (target) {
+							window.setTimeout(function () {
+								target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+							}, 60);
+						}
+						window.setTimeout(function () {
+							if (window.Cognito && typeof window.Cognito.resize === 'function') {
+								window.Cognito.resize();
+							}
+						}, 150);
+					});
+				})();
+			</script>
+			<div class="elementor-element elementor-element-b686a79 exad-sticky-section-no exad-glass-effect-no elementor-widget elementor-widget-spacer" data-id="b686a79" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
 				<div class="elementor-widget-container">
 							<div class="elementor-spacer">
 			<div class="elementor-spacer-inner"></div>
@@ -405,7 +439,30 @@ Our applicants can show their abilities in various ways, for example, through or
 </ul>
 <b>Секції &#8220;Портфоліо або посилання на Ваші роботи або відео&#8221; та “Додаткова інформація” </b><span style="font-weight: 400">не є обов’язковими для заповнення, але тут Ви можете поділитися з нами тим, про що не вдалося розказати у попередніх секціях. Тут також можна вказати посилання на свою сторінку-портфоліо. Це може бути інстаграм-сторінка з виставкою робіт, або арт-портфоліо, або Github-профіль з проєктами, або YouTube-відео з Вашою участю, або Google Slides-презентація Вашого проєкту, Google Drive-папка з роботами або ресурсами тощо. </span><span style="font-weight: 400">Ви не зменшуєте свої шанси потрапити у проєкт, якщо залишите ці секції без відповіді.</span>
 
-Бажаємо успіху!                    </div>
+Бажаємо успіху!
+
+<div id="ulta-2027-application-form" style="max-width: 960px; margin: 0 auto 48px;">
+	<script src="https://www.cognitoforms.com/f/seamless.js" data-key="FCyc0gPJYUCcIvH4eF_l4A" data-form="1"></script>
+</div>
+<script>
+	(function () {
+		function resizeCognitoForm() {
+			window.setTimeout(function () {
+				if (window.Cognito && typeof window.Cognito.resize === 'function') {
+					window.Cognito.resize();
+				}
+			}, 100);
+		}
+
+		document.addEventListener('click', function (event) {
+			if (event.target.closest('[aria-controls="application-form-tab"]')) {
+				resizeCognitoForm();
+			}
+		});
+	})();
+</script>
+
+                    </div>
 		                    </div>
         </div>
 				</div>
